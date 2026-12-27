@@ -12,7 +12,7 @@ El usuario ha autorizado trabajar en N64, pero ha pedido este plan antes de come
 
 ## 2. Contexto de partida y grado de certeza
 
-Repositorio: https://github.com/sempitern0/Cartivo
+Repositorio: https://github.com/thirteenthseat/Cartivo
 
 La última revisión comunicada en la conversación tomó `main` en `62dc1c7`, con PS1 integrado mediante la PR #34. La PR #35 trabajaba carga CUE, foco y perfiles, y afectaba a reproductor, Worker, protocolo, almacenamiento y entrada. **Es una referencia histórica, no una comprobación del estado remoto actual.**
 

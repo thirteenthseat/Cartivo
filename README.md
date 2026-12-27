@@ -56,7 +56,7 @@ Sin permisos de administrador, con `winget` (incluido en Windows 10 y 11).
 
    ```powershell
    gh auth login
-   gh repo clone sempitern0/Cartivo
+   gh repo clone thirteenthseat/Cartivo
    cd Cartivo
    fnm install
    fnm use
@@ -75,7 +75,7 @@ Con `curl`, `unzip` y `git` instalados (en Debian o Ubuntu: `sudo apt install cu
 ```sh
 curl -fsSL https://fnm.vercel.app/install | bash   # fnm y su línea en ~/.bashrc o ~/.zshrc
 exec $SHELL                                        # recarga la shell
-git clone https://github.com/sempitern0/Cartivo.git
+git clone https://github.com/thirteenthseat/Cartivo.git
 cd Cartivo
 fnm install
 fnm use
